@@ -34,12 +34,12 @@
 
 ## Skydive 模式：让 Agent 上手操作电脑
 
-- macOS 桌面端支持 [Skydive 模式](docs/desktop/dual-brain.zh.md)，可通过语音控制鼠标和键盘
+- macOS 桌面端支持 [Skydive 模式](https://github.com/QwenAudio/qwen-audio-agent/blob/main/docs/desktop/dual-brain.zh.md)，可通过语音控制鼠标和键盘
 - 结合当前屏幕内容和多轮对话，定位并框选目标区域，添加文字标注
 - 自主规划并执行多步任务，根据每一步的操作结果调整下一步动作
 - 桌面操作与实时语音对话并行，执行中可随时补充要求或更改目标
 
-<video src="https://github.com/user-attachments/assets/fc7be42b-9579-4721-a3dc-2aeb138d01b5" controls width="100%"></video>
+https://github.com/user-attachments/assets/5f6c77c6-0729-4af5-a30d-2e4196254c8f
 
 ## 对话继续，任务也在继续
 
@@ -109,6 +109,7 @@
 | [StepAudio 3 Realtime](docs/voice-frontends/stepfun.zh.md) | 云端 | StepFun API Key | 全双工语音、工具调用 |
 | [Speech-to-Speech](docs/voice-frontends/speech-to-speech.zh.md) | 自行部署 | 启动服务并填写地址 | 由服务端配置 STT / LLM / TTS |
 | [MiniCPM-o 4.5](docs/voice-frontends/minicpm-o.zh.md) | 本地或云端 | 提供兼容服务地址 | 实时视频输入、不支持工具调用 |
+| [MiniCPM-o 5.5](docs/voice-frontends/minicpm-o.zh.md) | 云端 | 面壁智能 API Key | 全双工语音、原生工具调用 |
 
 前台连接统一使用供应商、模型、API Key、服务地址和音色配置；模型支持列表与协议参数
 由框架维护。详见[语音前台配置](docs/configuration/frontend.zh.md)。

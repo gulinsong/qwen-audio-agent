@@ -40,12 +40,12 @@ tells you:
 
 ## Computer Use with Skydive Mode
 
-- Voice control of the mouse and keyboard through [Skydive Mode](docs/desktop/dual-brain.md) on macOS
+- Voice control of the mouse and keyboard through [Skydive Mode](https://github.com/QwenAudio/qwen-audio-agent/blob/main/docs/desktop/dual-brain.md) on macOS
 - On-screen highlighting and text annotations guided by the current screen and conversation history
 - Multi-step task planning and execution that adapts to the result of each action
 - Realtime voice interaction during desktop tasks, so you can give follow-up instructions or change the goal mid-task
 
-<video src="https://github.com/user-attachments/assets/0a07ab43-a80e-4626-a365-f174d874f0e2" controls width="100%"></video>
+https://github.com/user-attachments/assets/bb81f94c-a59b-4153-ad48-d0b7c31bb803
 
 ## Conversation Continues, Tasks Too
 
@@ -117,6 +117,7 @@ tasks. They integrate independently and can be combined as needed.
 | [StepAudio 3 Realtime](docs/voice-frontends/stepfun.md) | Cloud | StepFun API Key | Full-duplex voice, tool calling |
 | [Speech-to-Speech](docs/voice-frontends/speech-to-speech.md) | Self-hosted | Start the service and set its URL | Service-managed STT / LLM / TTS |
 | [MiniCPM-o 4.5](docs/voice-frontends/minicpm-o.md) | Local or cloud | Compatible service URL | Live video input, no tool calling |
+| [MiniCPM-o 5.5](docs/voice-frontends/minicpm-o.md) | Cloud | ModelBest API key | Full-duplex audio and native tool calls |
 
 Frontend connections share the same provider, model, API Key, service URL, and
 voice settings. Supported models and protocol parameters are maintained by the
